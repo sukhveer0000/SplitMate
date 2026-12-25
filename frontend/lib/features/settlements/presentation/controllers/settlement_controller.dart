@@ -1,15 +1,13 @@
 import 'package:frontend/features/home/presentation/controllers/personal_balance_controller.dart';
+import 'package:frontend/features/settlements/domain/entities/sattlement_entity.dart';
+import 'package:frontend/features/settlements/domain/entities/settlement_suggestion_entity.dart';
+import 'package:frontend/features/settlements/domain/usecases/create_settlement_usecase.dart';
+import 'package:frontend/features/settlements/domain/usecases/delete_settlement_usecase.dart';
+import 'package:frontend/features/settlements/domain/usecases/get_settlement_history_usecase.dart';
+import 'package:frontend/features/settlements/domain/usecases/get_settlement_suggestions_usecase.dart';
 import 'package:get/get.dart';
 
 import 'package:frontend/features/balance/presentation/controllers/balance_controller.dart';
-
-import '../../domain/entities/sattlement_entity.dart';
-import '../../domain/entities/settlement_suggestion_entity.dart';
-
-import '../../domain/usecases/get_settlement_suggestions_usecase.dart';
-import '../../domain/usecases/get_settlement_history_usecase.dart';
-import '../../domain/usecases/create_settlement_usecase.dart';
-import '../../domain/usecases/delete_settlement_usecase.dart';
 
 class SettlementController extends GetxController {
   final GetSettlementSuggestionsUseCase getSuggestionsUseCase;

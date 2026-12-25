@@ -16,7 +16,6 @@ class ExpenseModel extends ExpenseEntity {
 
   factory ExpenseModel.fromJson(Map<String, dynamic> json) {
     final splitsJson = json['splits'] as List<dynamic>? ?? [];
-
     return ExpenseModel(
       id: json['id'].toString(),
       groupId: (json['group_id'] ?? json['groupId']).toString(),
